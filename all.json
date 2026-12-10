@@ -4,37 +4,37 @@
       "name": "韩剧网",
       "type": 3,
       "api": "csp_9hanju",
-      "ext": "https://raw.githubusercontent.com/hui728521/xptv/refs/heads/main/js/%E9%9F%A9%E5%89%A7%E7%BD%91_xptv_v2.js"
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/hui728521/xptv/refs/heads/main/js/%E9%9F%A9%E5%89%A7%E7%BD%91_xptv_v2.js"
     },
     {
       "name": "无广告影视",
       "type": 3,
       "api": "csp_noads",
-      "ext": "https://raw.githubusercontent.com/hui728521/xptv/refs/heads/main/js/%E6%97%A0%E5%B9%BF%E5%91%8A%E5%BD%B1%E8%A7%86%E6%BA%90.js"
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/hui728521/xptv/refs/heads/main/js/%E6%97%A0%E5%B9%BF%E5%91%8A%E5%BD%B1%E8%A7%86%E6%BA%90.js"
     },
     {
       "name": "PPnix",
       "type": 3,
       "api": "csp_ppnix",
-      "ext": "https://raw.githubusercontent.com/hui728521/xptv/refs/heads/main/js/ppnix.js"
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/hui728521/xptv/refs/heads/main/js/ppnix.js"
     },
     {
       "name": "通用MacCMS",
       "type": 3,
       "api": "csp_maccms",
-      "ext": "https://raw.githubusercontent.com/hui728521/xptv/refs/heads/main/js/%E9%80%9A%E7%94%A8MacCMS%E6%BA%90%E6%A8%A1%E6%9D%BF.js"
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/hui728521/xptv/refs/heads/main/js/%E9%80%9A%E7%94%A8MacCMS%E6%BA%90%E6%A8%A1%E6%9D%BF.js"
     },
     {
       "name": "茶杯狐",
       "type": 3,
       "api": "csp_cupfox",
-      "ext": "https://raw.githubusercontent.com/hui728521/xptv/refs/heads/main/js/%E8%8C%B6%E6%9D%AF%E7%8B%90_cupfox_xptv.js"
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/hui728521/xptv/refs/heads/main/js/%E8%8C%B6%E6%9D%AF%E7%8B%90_cupfox_xptv.js"
     },
     {
       "name": "欧乐🪜",
       "type": 3,
       "api": "csp_Olevod",
-      "ext": "https://raw.githubusercontent.com/fangkuia/XPTV/refs/heads/main/js/ole.js"
+      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/fangkuia/XPTV/refs/heads/main/js/ole.js"
     }
   ]
 }
